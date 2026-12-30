@@ -1,0 +1,24 @@
+Summit Health
+
+Foods and portions: US Department of Agriculture, Agricultural Research Service,
+FoodData Central, Survey Foods (FNDDS), October 2024 CSV distribution.
+https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_survey_food_csv_2024-10-31.zip
+Extracted energy, protein, carbohydrate, fat, descriptions, FDC IDs and selected
+portion weights. Values in foods.json are per 100 g.
+Source and usage: https://fdc.nal.usda.gov/
+
+Barcode results: Open Food Facts contributors, Open Database License (ODbL).
+https://world.openfoodfacts.org/terms-of-use
+
+Photo classification: onnx-community/swin-finetuned-food101-ONNX
+https://huggingface.co/onnx-community/swin-finetuned-food101-ONNX
+Unmodified onnx/model_q4.onnx distributed as food101.onnx under Apache 2.0.
+See LICENSE-Apache-2.0.txt. Food-101 recognises categories, not portion sizes.
+
+Body diagrams: Original Summit front and back vector illustrations.
+
+Exercise illustrations from RepDB (https://repdb.co), used in-app under the free tier with attribution.
+https://github.com/RepDB/exercise-dataset
+See LICENSE-RepDB.md. Rope pushdown, leg press calf raise and interactive muscle diagrams are original Summit SVGs.
+
+Exercise muscle targets and equipment metadata in exerciseFocus.json use the RepDB free-tier dataset with in-app attribution. See LICENSE-RepDB.md. The 40 summit-*.svg files are original illustrations for two replacement movements and 18 dumbbell variations. Exercise study summaries and PubMed identifiers are maintained in src/features/next/liftEvidence.ts.

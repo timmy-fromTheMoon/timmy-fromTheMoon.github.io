@@ -1,1 +1,0 @@
-import{n as e}from"./CampPixiCanvas-MiWLvwhw.js";export{e as WebGPURenderer};
